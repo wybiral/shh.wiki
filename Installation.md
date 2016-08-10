@@ -1,5 +1,3 @@
-# Installation
-
 ## Install with pip
 ```
 pip install shh
